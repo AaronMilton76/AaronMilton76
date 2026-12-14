@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi, I'm Aaron 👋
 
-<!--
-**AaronMilton76/AaronMilton76** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+CS + Business student at **Wilfrid Laurier University** (BCS & BBA, 2029), working where technology meets business.
 
-Here are some ideas to get you started:
+- 💼 Co-op at **Manulife**, working on an enterprise GenAI portfolio: reporting, automation, and AI governance
+- 🔨 Currently building: a full-stack budgeting app (Next.js + PostgreSQL) that turns bank CSV exports into spending insights
+- 🎯 Looking for **Fall 2027 co-op** roles in software development and data
+- 📫 Reach me on [LinkedIn](https://www.linkedin.com/in/aaron-milton)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tech I work with
+
+**Languages:** TypeScript · JavaScript · Python · SQL · Java  
+**Frameworks & tools:** React · Next.js · PostgreSQL · Pandas · Git  
+**Business tech:** Power BI · Power Automate · Excel (VBA)
